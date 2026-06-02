@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fa68baf5-e48f-45cc-a582-e478ab0df8de" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Agent项目.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/agent/react_agent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/agent/tools/agent_tools.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/agent/tools/middleware.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/agent.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/chroma.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/prompts.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/rag.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/external/records.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/扫地机器人100问.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/扫地机器人100问2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/扫拖一体机器人100问.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/故障排除.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/维护保养.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/选购指南.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/prompts/main_prompt.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/prompts/rag_summarize.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/prompts/report_prompt.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rag/rag_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rag/vector_store.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/chain_debug.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/config_handler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/file_handler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/logger_handler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/path_tools.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/prompt_loader.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3ERMmYLi8gdQjOn8foUycS6HtU3" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.agent_tools.executor": "Run",
+    "Python.app.executor": "Run",
+    "Python.logger_handler.executor": "Run",
+    "Python.path_tools.executor": "Run",
+    "Python.prompt_loader.executor": "Run",
+    "Python.rag_service.executor": "Run",
+    "Python.vector_store.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/PracticeCodeProject/Agent项目/data/external",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\PracticeCodeProject\Agent项目\data\external" />
+      <recent name="D:\PracticeCodeProject\Agent项目\data" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="fa68baf5-e48f-45cc-a582-e478ab0df8de" name="更改" comment="" />
+      <created>1780137088318</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780137088318</updated>
+      <workItem from="1780137089425" duration="1287000" />
+      <workItem from="1780197982093" duration="6849000" />
+      <workItem from="1780206029217" duration="309000" />
+      <workItem from="1780206378242" duration="19451000" />
+      <workItem from="1780401166821" duration="899000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Agent$prompt_loader.coverage" NAME="prompt_loader 覆盖结果" MODIFIED="1780317160782" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/utils" />
+    <SUITE FILE_PATH="coverage/Agent$logger_handler.coverage" NAME="logger_handler 覆盖结果" MODIFIED="1780202771970" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/utils" />
+    <SUITE FILE_PATH="coverage/Agent$app.coverage" NAME="app 覆盖结果" MODIFIED="1780317172154" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Agent$path_tools.coverage" NAME="path_tools 覆盖结果" MODIFIED="1780201453577" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/utils" />
+    <SUITE FILE_PATH="coverage/Agent$rag_service.coverage" NAME="rag_service 覆盖结果" MODIFIED="1780314428332" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/rag" />
+    <SUITE FILE_PATH="coverage/Agent$vector_store.coverage" NAME="vector_store 覆盖结果" MODIFIED="1780312217700" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/rag" />
+    <SUITE FILE_PATH="coverage/Agent$agent_tools.coverage" NAME="agent_tools 覆盖结果" MODIFIED="1780315916620" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/agent/tools" />
+  </component>
+</project>
